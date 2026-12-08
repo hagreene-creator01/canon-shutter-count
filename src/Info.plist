@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Canon Shutter Count</string>
+  <key>CFBundleDisplayName</key><string>Canon Shutter Count</string>
+  <key>CFBundleIdentifier</key><string>io.github.canon-shutter-count</string>
+  <key>CFBundleVersion</key><string>1.0</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleExecutable</key><string>ShutterCount</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>NSAppleEventsUsageDescription</key><string>Shows results in dialog boxes and opens Terminal to install gphoto2.</string>
+</dict>
+</plist>
